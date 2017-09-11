@@ -7,7 +7,8 @@ Docker
     Docker for Azure: https://www.docker.com/docker-azure
 
 Hosting Platforms  
-    Amazon: https://aws.amazon.com/docker/  
+    Amazon: EC2 Container Service vs Docker Enterprise Edition  
+        https://aws.amazon.com/docker/  
     Azure: https://azure.microsoft.com/en-us/services/container-service/
 
 
