@@ -5,7 +5,7 @@ Docker
     Community Edition Download: https://store.docker.com/editions/community/docker-ce-desktop-windows
 
 
-Hosting Platforms
+Hosting Platforms  
     Amazon: https://aws.amazon.com/docker/
 
 
