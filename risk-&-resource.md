@@ -4,6 +4,11 @@
 * project
   * dotnetcore
   * aspnetcore
+    * social login
+    * async data access
+    * async controllers
+    * async handlers
+  * configuration  
 * sdlc
   * docker
     * local installation and execution
@@ -13,3 +18,6 @@
     * automated docker-build execution
 * operations
   * idiot-proof with auditing
+* technology
+
+  
