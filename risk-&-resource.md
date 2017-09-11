@@ -16,6 +16,9 @@
     * remote compilation & registration
     * remote deploy & execution
     * automated docker-build execution
+  * docker concepts
+    * how to push/pull docker images
+    * daemon and cli (golang)
 * operations
   * idiot-proof with auditing
 * technology
