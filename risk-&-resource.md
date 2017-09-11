@@ -9,6 +9,7 @@
     * async controllers
     * async handlers
   * configuration  
+  * dotnet standard 2.0
 * sdlc
   * docker
     * local installation and execution
