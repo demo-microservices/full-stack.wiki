@@ -4,7 +4,7 @@ Containerized Microservices: https://docs.microsoft.com/en-us/dotnet/standard/mi
 Docker
     Community Edition:  
     Download: https://store.docker.com/editions/community/docker-ce-desktop-windows  
-    Docker for Azure: https://www.docker.com/docker-azure
+    Docker for Azure: https://www.docker.com/docker-azure  
     Docker Registry: https://docs.docker.com/registry/
 
 Hosting Platforms  
