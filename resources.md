@@ -2,5 +2,6 @@ Containerized Microservices: https://docs.microsoft.com/en-us/dotnet/standard/mi
 
 
 Docker
+    Community Edition Download: https://store.docker.com/editions/community/docker-ce-desktop-windows
 
     Amazon: https://aws.amazon.com/docker/
