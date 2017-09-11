@@ -5,16 +5,11 @@
   * dotnetcore
   * aspnetcore
 * sdlc
-  * value proposition
-  * scope
-  * risks
-    * docker
-      * local installation and execution
-      * remote registry setup
-      * remote compilation & registration
-      * remote deploy & execution
-  * requirements
-    * functional
-    * non-functional
+  * docker
+    * local installation and execution
+    * remote registry setup
+    * remote compilation & registration
+    * remote deploy & execution
+    * automated docker-build execution
 * operations
   * idiot-proof with auditing
