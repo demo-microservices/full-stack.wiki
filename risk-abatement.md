@@ -5,3 +5,4 @@
 5. automated unit testing and build of project on remote server
 6. deployment of docker image to amazon
 7. deployment of docker image to azure
+8. social media login
