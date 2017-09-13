@@ -16,7 +16,7 @@
 
 * project
    * clone-git-project
-      * documentation: https://www.git-scm.com/docs/git-clone
+      * documentation: https://www.git-scm.com/docs/git-clone ![git clone repo](https://github.com/demo-microservices/full-stack/blob/master/doc.git.clone.PNG)
 
 
 
