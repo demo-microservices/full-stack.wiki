@@ -19,7 +19,9 @@
       * open powershell ise (start->run->powershell_ise->enter)
       * determine if docker is installed: {powershell: 'b'docker info'b'}
       * download aspnetcore build docker image: ```docker pull microsoft/aspnetcore-build```
-   * [clone-git-project](https://www.git-scm.com/docs/git-clone)  
+   * clone-git-project
+      * execute powershell command: ``` git clone {url-of-github-repository} ```
+       * [clone-documentation](https://www.git-scm.com/docs/git-clone)  
  ![git clone repo](https://github.com/demo-microservices/full-stack/blob/master/doc.git.clone.PNG)
 
 
