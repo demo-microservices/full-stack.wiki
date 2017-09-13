@@ -9,6 +9,9 @@
       * setup-tips: https://github.com/dotnet-architecture/eShopOnContainers/wiki/02.-Setting-eShopOnContainers-in-a-Visual-Studio-2017-environment
    * git-for-windows
       * download: https://git-for-windows.github.io/
+   * dotnetcore-for-windows
+      * download: https://www.microsoft.com/net/download/core#/current
+
 
 
    
