@@ -22,7 +22,7 @@
    * clone-git-project
       * execute powershell command: ``` git clone https://github.com/{repository} ```
        * [clone-documentation](https://www.git-scm.com/docs/git-clone)  
- ![git clone repo](https://github.com/demo-microservices/full-stack/blob/master/doc.git.clone.PNG)
+ ![git clone command documentation](https://github.com/demo-microservices/full-stack/blob/master/doc.git.clone.PNG)
 
 
 
