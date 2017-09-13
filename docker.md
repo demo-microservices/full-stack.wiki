@@ -5,4 +5,4 @@
       * define the services that together make up the application in docker-compose.yml (isolated aggregation of containers execution)
       * [docker-compose](https://docs.docker.com/compose/install/)
       * add Dockerfile for each part of system so each may run independantly, also add docker-compose.yml to link the parts
-      * [compose-in-production](When you define your app with Compose in development, you can use this definition to run your application in different environments such as CI, staging, and production.)
+      * [When you define your app with Compose in development, you can use this definition to run your application in different environments such as CI, staging, and production.](https://docs.docker.com/v1.11/compose/production/)
