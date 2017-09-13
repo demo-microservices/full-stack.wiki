@@ -7,6 +7,8 @@
    * docker ce for windows
       * install: https://docs.docker.com/docker-for-windows/install/
       * setup-tips: https://github.com/dotnet-architecture/eShopOnContainers/wiki/02.-Setting-eShopOnContainers-in-a-Visual-Studio-2017-environment
+   * git-for-windows
+      * download: https://git-for-windows.github.io/
 
 
    
