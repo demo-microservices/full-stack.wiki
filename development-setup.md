@@ -12,7 +12,7 @@
    * dotnetcore-for-windows
       * download: https://www.microsoft.com/net/download/core#/current
    * npm-for-windows
-      * download: https://nodejs.org/en/
+      * [download] (https://nodejs.org/en/)
 
 * project
    * clone-git-project
