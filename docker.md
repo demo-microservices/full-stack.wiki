@@ -1,3 +1,5 @@
-* docker-compose https://docs.docker.com/compose/install/
-* Docker Compose will use the Dockerfile if you add the build command to the project's docker-compose.yml
-* specify the path to Dockerfiles using /build {path-to-dockerfile}
+* Docker Compose
+   * is a tool for defining and running multi-container Docker applications
+   * define the services that together make up the application in docker-compose.yml (isolated aggregation of containers execution)
+   * docker-compose https://docs.docker.com/compose/install/
+   * 
