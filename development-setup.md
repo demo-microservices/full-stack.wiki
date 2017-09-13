@@ -15,6 +15,10 @@
       * [download npm](https://nodejs.org/en/)
 
 * project
+   * download aspnetcore build docker image
+      * open powershell ise (start->run->powershell_ise->enter)
+      * determine if docker is installed (docker info)
+      * docker pull microsoft/aspnetcore-build
    * [clone-git-project](https://www.git-scm.com/docs/git-clone)  
  ![git clone repo](https://github.com/demo-microservices/full-stack/blob/master/doc.git.clone.PNG)
 
