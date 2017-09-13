@@ -1,18 +1,18 @@
 * laptop (windows 10)
    * visual studio 15.3 (alt: vscode)
-      * install vscode: https://code.visualstudio.com/download
-         * getting-started: https://code.visualstudio.com/docs?start=true
-      * install vs2017: https://www.visualstudio.com/downloads/
-         * setup-tips: https://github.com/dotnet-architecture/eShopOnContainers/wiki/02.-Setting-eShopOnContainers-in-a-Visual-Studio-2017-environment
+      * [install vscode](https://code.visualstudio.com/download)
+         * [getting-started](https://code.visualstudio.com/docs?start=true)
+      * [install vs2017](https://www.visualstudio.com/downloads/)
+         * [setup-tips](https://github.com/dotnet-architecture/eShopOnContainers/wiki/02.-Setting-eShopOnContainers-in-a-Visual-Studio-2017-environment)
    * docker ce for windows
-      * install: https://docs.docker.com/docker-for-windows/install/
-      * setup-tips: https://github.com/dotnet-architecture/eShopOnContainers/wiki/02.-Setting-eShopOnContainers-in-a-Visual-Studio-2017-environment
+      * [install](https://docs.docker.com/docker-for-windows/install/)
+      * [setup-tips](https://github.com/dotnet-architecture/eShopOnContainers/wiki/02.-Setting-eShopOnContainers-in-a-Visual-Studio-2017-environment)
    * git-for-windows
-      * download: https://git-for-windows.github.io/
+      * [download git for windows](https://git-for-windows.github.io/)
    * dotnetcore-for-windows
-      * download: https://www.microsoft.com/net/download/core#/current
+      * [download dotnetcore](https://www.microsoft.com/net/download/core#/current)
    * npm-for-windows
-      * [download](https://nodejs.org/en/)
+      * [download npm](https://nodejs.org/en/)
 
 * project
    * clone-git-project
