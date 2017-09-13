@@ -16,6 +16,7 @@
     * remote registry setup
     * remote compilation & registration
     * remote deploy & execution
+    * .sh/.ps1 build script
     * automated docker-build execution
   * docker concepts
     * how to push/pull docker images
