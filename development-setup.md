@@ -11,6 +11,8 @@
       * download: https://git-for-windows.github.io/
    * dotnetcore-for-windows
       * download: https://www.microsoft.com/net/download/core#/current
+   * npm-for-windows
+      * download: https://nodejs.org/en/
 
 
 
