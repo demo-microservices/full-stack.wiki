@@ -2,4 +2,5 @@
    * is a tool for defining and running multi-container Docker applications
    * define the services that together make up the application in docker-compose.yml (isolated aggregation of containers execution)
    * docker-compose https://docs.docker.com/compose/install/
-   * 
+   * add Dockerfile for each part of system so each may run independantly, also add docker-compose.yml to link the parts
+
