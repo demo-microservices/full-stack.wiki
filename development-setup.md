@@ -14,6 +14,11 @@
    * npm-for-windows
       * download: https://nodejs.org/en/
 
+* project
+   * clone-git-project
+      * documentation: https://www.git-scm.com/docs/git-clone
+
+
 
 
    
