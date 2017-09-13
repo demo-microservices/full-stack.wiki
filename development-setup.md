@@ -23,7 +23,8 @@
       * execute powershell command: ``` git clone https://github.com/{repository} ```
        * [clone-documentation](https://www.git-scm.com/docs/git-clone)  
  ![git clone command documentation](https://github.com/demo-microservices/full-stack/blob/master/doc.git.clone.PNG)
-
+   * navigate to solution root folder: ``` cd path\to\solution\folder ```
+   * 
 
 
 
