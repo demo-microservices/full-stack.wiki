@@ -21,6 +21,8 @@
 
 * continuous-delivery
    * shortens the feedback loop
+   * the ability to deliver any code build to any zone on demand through the use of automated processes
+
 * delivery-pipeline (source code checkin to solution release)
    * automated manifestation of the process for getting software from version control to end users
    * models the process of team/individual collaboration, execution of automated processes, through to release management.  Often it is accompanied by visibility via dashboard
