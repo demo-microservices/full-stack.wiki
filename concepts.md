@@ -41,6 +41,9 @@
       * self-testing-code (comprehensive automated tests against functional code)
 
 * containers
+   * wrap up an application into its own isolated box
+      * no knowledge of any other applications or processes
+      * 
 
 * data consistency
    * transactional (normalized, centralized)
