@@ -28,9 +28,27 @@
    * models the process of team/individual collaboration, execution of automated processes, through to release management.  Often it is accompanied by visibility via dashboard
 
 * devops
+   * primary characteristic of DevOps culture is increased collaboration between the roles of development and operations
+   * attitude of shared responsibility, fostered by cultural shifts, within teams and at an organizational level
+      * organizational culture
+         * no silos between development and operations, handovers & signoffs discourage shared responsibility and contributes to blame.  Blurs or eliminates distinction between developer and operations
+         * autonomous teams
+            * developers and operations staff need to be able to make decisions and apply changes without convoluted decision making processes.
+      * team culture
+         * shared responsibility: build quality in, automation, feedback
+   * build quality into the development process
+      * continuous delivery
+      * self-testing-code (comprehensive automated tests against functional code)
 
 * containers
 
 * data consistency
    * transactional (normalized, centralized)
    * eventual (distributed)
+
+* dependency chain
+   * timely feedback depends upon reliably deployable product
+   * reliably deployable product depends upon continuous delivery
+   * continuous delivery depends upon continuous integration
+   * continuous integration depends upon functional unit testing
+   * functional unit testing depends upon functional requirements
