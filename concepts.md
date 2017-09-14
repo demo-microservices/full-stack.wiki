@@ -9,3 +9,7 @@
 * devops
 
 * containers
+
+* data consistency
+   * transactional (normalized, centralized)
+   * eventual (distributed)
