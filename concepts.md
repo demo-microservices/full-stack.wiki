@@ -1,9 +1,10 @@
-micro-services
+* micro-services
 
-continuous-integration
+* continuous-integration
+   * developers push code into common repo, test & build, in order to synchronize their changes with that of other developers.
 
-continuous-delivery
+* continuous-delivery
 
-devops
+* devops
 
-containers
+* containers
